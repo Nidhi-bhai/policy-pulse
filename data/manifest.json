@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T16:09:38+05:30",
-  "item_count": 2479,
+  "generated_at": "2026-11-29T16:11:49+05:30",
+  "item_count": 2527,
   "source_families": [
     "cbic",
     "dgft",
@@ -13,7 +13,8 @@
     "cbic",
     "egazette",
     "pib",
-    "rbi"
+    "rbi",
+    "sebi"
   ],
   "llm": "off",
   "sources": [
@@ -22,7 +23,7 @@
       "name": "Press Information Bureau",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "fetched": 36,
+      "fetched": 31,
       "error": null
     },
     {
@@ -37,9 +38,9 @@
       "id": "sebi",
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebirss.xml",
-      "ok": false,
-      "fetched": 0,
-      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "ok": true,
+      "fetched": 52,
+      "error": null
     },
     {
       "id": "cbic",
