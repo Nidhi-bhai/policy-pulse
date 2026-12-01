@@ -1,7 +1,220 @@
 {
   "month": "2026-11",
-  "item_count": 1660,
+  "item_count": 1672,
   "items": [
+    {
+      "id": "42cc43ddbb973ee3",
+      "source": "rbi",
+      "source_name": "Reserve Bank of India",
+      "feed": "rbi-notifications",
+      "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0",
+      "date": "2026-11-30",
+      "date_precision": "published",
+      "excerpt": "RBI/DOR/2026-27/319 CO.DOR.RAUG.No.270/07-01-000/2026-2027 November 30, 2026 Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026 Contents A. Licensing of Urban Co-operative Banks (UCBs) 1. Preamble 2....",
+      "instrument": "RBI notification",
+      "body_name": "",
+      "language": "en",
+      "sectors": [
+        "banking"
+      ],
+      "what_changed": "Listed by the source as RBI notification. Official headline: “Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026”. Source text includes: “RBI/DOR/2026-27/319 CO.DOR.RAUG.No.270/07-01-000/2026-2027 November 30, 2026 Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026 Contents A. Licensing of Urban Co-operative Banks (UCBs) 1. Preamble 2....”.",
+      "who_affected": "Sector tags come only from words in that text: Banking & finance. A tag means the word appeared. It does not mean every firm in that sector is covered.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
+      "first_seen": "2026-12-02T01:05:22+05:30"
+    },
+    {
+      "id": "4ab2d688f84ad6f9",
+      "source": "rbi",
+      "source_name": "Reserve Bank of India",
+      "feed": "rbi-notifications",
+      "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13771&Mode=0",
+      "date": "2026-11-30",
+      "date_precision": "published",
+      "excerpt": "RBI/DOR/2026-27/318 CO.DOR.RAUG.No.269/07-01-000/2026-2027 November 30, 2026 Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026 The Reserve Bank of India being satisfied that it is necessary and...",
+      "instrument": "RBI notification",
+      "body_name": "",
+      "language": "en",
+      "sectors": [
+        "banking"
+      ],
+      "what_changed": "Listed by the source as RBI notification. Official headline: “Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026”. Source text includes: “RBI/DOR/2026-27/318 CO.DOR.RAUG.No.269/07-01-000/2026-2027 November 30, 2026 Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026 The Reserve Bank of India being satisfied that it is necessary and...”.",
+      "who_affected": "Sector tags come only from words in that text: Banking & finance. A tag means the word appeared. It does not mean every firm in that sector is covered.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
+      "first_seen": "2026-12-02T01:05:22+05:30"
+    },
+    {
+      "id": "89b0b72ca10e3736",
+      "source": "rbi",
+      "source_name": "Reserve Bank of India",
+      "feed": "rbi-notifications",
+      "title": "Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025)",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13770&Mode=0",
+      "date": "2026-11-30",
+      "date_precision": "published",
+      "excerpt": "RBI/2026-27/317 A.P. (DIR Series) Circular No. 29 November 30, 2026 To All Authorised Persons Madam / Sir, Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs...",
+      "instrument": "RBI notification",
+      "body_name": "",
+      "language": "en",
+      "sectors": [
+        "banking"
+      ],
+      "what_changed": "Listed by the source as RBI notification. Official headline: “Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025)”. Source text includes: “RBI/2026-27/317 A.P. (DIR Series) Circular No. 29 November 30, 2026 To All Authorised Persons Madam / Sir, Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs...”.",
+      "who_affected": "Sector tags come only from words in that text: Banking & finance. A tag means the word appeared. It does not mean every firm in that sector is covered.",
+      "impact": "The official text mentions a registration, licence, or compliance step. Open the source to see who it applies to.",
+      "impact_from_notice": true,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
+      "first_seen": "2026-12-02T01:05:22+05:30"
+    },
+    {
+      "id": "4d6ce9405ee4227c",
+      "source": "sebi",
+      "source_name": "Securities and Exchange Board of India",
+      "feed": "sebi-rss",
+      "title": "Order in the matter of GB Global Limited (earlier known as Mandhana Industries Limited)",
+      "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-the-matter-of-gb-global-limited-earlier-known-as-mandhana-industries-limited-_106006.html",
+      "date": "2026-11-30",
+      "date_precision": "published",
+      "excerpt": "Order in the matter of GB Global Limited (earlier known as Mandhana Industries Limited)",
+      "instrument": "SEBI update",
+      "body_name": "",
+      "language": "en",
+      "sectors": [],
+      "what_changed": "Listed by the source as SEBI update. Official headline: “Order in the matter of GB Global Limited (earlier known as Mandhana Industries Limited)”.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
+      "first_seen": "2026-12-02T01:05:22+05:30"
+    },
+    {
+      "id": "824641dfe085fdb6",
+      "source": "sebi",
+      "source_name": "Securities and Exchange Board of India",
+      "feed": "sebi-rss",
+      "title": "Adjudication Order in the matter of Lyka Labs Limited",
+      "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-lyka-labs-limited_106002.html",
+      "date": "2026-11-30",
+      "date_precision": "published",
+      "excerpt": "Adjudication Order in the matter of Lyka Labs Limited",
+      "instrument": "SEBI update",
+      "body_name": "",
+      "language": "en",
+      "sectors": [],
+      "what_changed": "Listed by the source as SEBI update. Official headline: “Adjudication Order in the matter of Lyka Labs Limited”.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
+      "first_seen": "2026-12-02T01:05:22+05:30"
+    },
+    {
+      "id": "7f328735668d8cb5",
+      "source": "sebi",
+      "source_name": "Securities and Exchange Board of India",
+      "feed": "sebi-rss",
+      "title": "Notice of Demand under Recovery Certificate number 9328 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex Incorporation) (PAN: BATPD5150Q) [Defaulter] in the matter of Unregistered Investment Advisory by Mr. Indrajeet Dey (Proprietor of Tradex Incorporation): under Recovery Certificate No. 9328 of 2026.",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-demand-under-recovery-certificate-number-9328-of-2026-dated-november-30-2026-issued-to-mr-indrajeet-dey-proprietor-of-tradex-incorporation-pan-batpd5150q-defaulter-in-the-matter-of-_106001.html",
+      "date": "2026-11-30",
+      "date_precision": "published",
+      "excerpt": "Notice of Demand under Recovery Certificate number 9328 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex Incorporation) (PAN: BATPD5150Q) [Defaulter] in the matter of Unregistered Investment Advisory by Mr. Indrajeet Dey (Proprietor of Tradex...",
+      "instrument": "SEBI update",
+      "body_name": "",
+      "language": "en",
+      "sectors": [],
+      "what_changed": "Listed by the source as SEBI update. Official headline: “Notice of Demand under Recovery Certificate number 9328 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex Incorporation) (PAN: BATPD5150Q) [Defaulter] in the matter of Unregistered Investment Advisory by Mr. Indrajeet Dey (Proprietor of Tradex Incorporation): under Recovery Certificate No. 9328 of 2026.”. Source text includes: “Notice of Demand under Recovery Certificate number 9328 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex Incorporation) (PAN: BATPD5150Q) [Defaulter] in the matter of Unregistered Investment Advisory by Mr. Indrajeet Dey (Proprietor of Tradex...”.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
+      "first_seen": "2026-12-02T01:05:22+05:30"
+    },
+    {
+      "id": "827a8546da93d87d",
+      "source": "sebi",
+      "source_name": "Securities and Exchange Board of India",
+      "feed": "sebi-rss",
+      "title": "Notice of Demand under Recovery Certificate number 9327 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex Incorporation) (PAN: BATPD5150Q) [Defaulter] in the matter of Unregistered Investment Advisory by Mr. Indrajeet Dey (Proprietor of Tradex Incorporation): under Recovery Certificate No. 9327 of 2026.",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-demand-under-recovery-certificate-number-9327-of-2026-dated-november-30-2026-issued-to-mr-indrajeet-dey-proprietor-of-tradex-incorporation-pan-batpd5150q-defaulter-in-the-matter-of-_106000.html",
+      "date": "2026-11-30",
+      "date_precision": "published",
+      "excerpt": "Notice of Demand under Recovery Certificate number 9327 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex Incorporation) (PAN: BATPD5150Q) [Defaulter] in the matter of Unregistered Investment Advisory by Mr. Indrajeet Dey (Proprietor of Tradex...",
+      "instrument": "SEBI update",
+      "body_name": "",
+      "language": "en",
+      "sectors": [],
+      "what_changed": "Listed by the source as SEBI update. Official headline: “Notice of Demand under Recovery Certificate number 9327 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex Incorporation) (PAN: BATPD5150Q) [Defaulter] in the matter of Unregistered Investment Advisory by Mr. Indrajeet Dey (Proprietor of Tradex Incorporation): under Recovery Certificate No. 9327 of 2026.”. Source text includes: “Notice of Demand under Recovery Certificate number 9327 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex Incorporation) (PAN: BATPD5150Q) [Defaulter] in the matter of Unregistered Investment Advisory by Mr. Indrajeet Dey (Proprietor of Tradex...”.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
+      "first_seen": "2026-12-02T01:05:22+05:30"
+    },
+    {
+      "id": "b09cdb22fa174f7c",
+      "source": "sebi",
+      "source_name": "Securities and Exchange Board of India",
+      "feed": "sebi-rss",
+      "title": "Order in respect of Mr. Anil Gurjar in the matter of Unregistered Investment Adviser - Insight Research",
+      "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-respect-of-mr-anil-gurjar-in-the-matter-of-unregistered-investment-adviser-insight-research_105999.html",
+      "date": "2026-11-30",
+      "date_precision": "published",
+      "excerpt": "Order in respect of Mr. Anil Gurjar in the matter of Unregistered Investment Adviser - Insight Research",
+      "instrument": "SEBI update",
+      "body_name": "",
+      "language": "en",
+      "sectors": [],
+      "what_changed": "Listed by the source as SEBI update. Official headline: “Order in respect of Mr. Anil Gurjar in the matter of Unregistered Investment Adviser - Insight Research”.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
+      "first_seen": "2026-12-02T01:05:22+05:30"
+    },
+    {
+      "id": "3dd64aa7da8a83fd",
+      "source": "sebi",
+      "source_name": "Securities and Exchange Board of India",
+      "feed": "sebi-rss",
+      "title": "Adjudication Order in the matter of alleged front running by Kanodia Stock Broking Private Limited",
+      "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-alleged-front-running-by-kanodia-stock-broking-private-limited_105997.html",
+      "date": "2026-11-30",
+      "date_precision": "published",
+      "excerpt": "Adjudication Order in the matter of alleged front running by Kanodia Stock Broking Private Limited",
+      "instrument": "SEBI update",
+      "body_name": "",
+      "language": "en",
+      "sectors": [],
+      "what_changed": "Listed by the source as SEBI update. Official headline: “Adjudication Order in the matter of alleged front running by Kanodia Stock Broking Private Limited”.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
+      "first_seen": "2026-12-02T01:05:22+05:30"
+    },
     {
       "id": "pib-2343700",
       "source": "pib",
@@ -613,14 +826,14 @@
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64076",
       "date": "2026-11-30",
       "date_precision": "published",
-      "excerpt": "In pursuance of the announcement made in the Statement on Developmental and Regulatory Policies dated April 08, 2026, the Reserve Bank of India had issued Draft Directions on June 25, 2026, seeking feedback from market participants, stakeholders and other interested parties.…",
+      "excerpt": "In pursuance of the announcement made in the Statement on Developmental and Regulatory Policies dated April 08, 2026, the Reserve Bank of India had issued Draft Directions on June 25, 2026, seeking feedback from market participants, stakeholders and other interested parties....",
       "instrument": "RBI press release",
       "body_name": "",
       "language": "en",
       "sectors": [
         "banking"
       ],
-      "what_changed": "Listed by the source as RBI press release. Official headline: “RBI issues Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026”. Source text includes: “In pursuance of the announcement made in the Statement on Developmental and Regulatory Policies dated April 08, 2026, the Reserve Bank of India had issued Draft Directions on June 25, 2026, seeking feedback from market participants, stakeholders and other interested parties.…”.",
+      "what_changed": "Listed by the source as RBI press release. Official headline: “RBI issues Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026”. Source text includes: “In pursuance of the announcement made in the Statement on Developmental and Regulatory Policies dated April 08, 2026, the Reserve Bank of India had issued Draft Directions on June 25, 2026, seeking feedback from market participants, stakeholders and other interested parties....”.",
       "who_affected": "Sector tags come only from words in that text: Banking & finance. A tag means the word appeared. It does not mean every firm in that sector is covered.",
       "impact": "",
       "impact_from_notice": false,
@@ -638,14 +851,14 @@
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64075",
       "date": "2026-11-30",
       "date_precision": "published",
-      "excerpt": "Today, the Reserve Bank of India released the 11th edition of its annual statistical publication, Handbook of Statistics on Indian States, 2025–26. The publication brings together a wide range of regional statistics from various sources. The Handbook provides historical data…",
+      "excerpt": "Today, the Reserve Bank of India released the 11th edition of its annual statistical publication, Handbook of Statistics on Indian States, 2025–26. The publication brings together a wide range of regional statistics from various sources. The Handbook provides historical data...",
       "instrument": "RBI press release",
       "body_name": "",
       "language": "en",
       "sectors": [
         "banking"
       ],
-      "what_changed": "Listed by the source as RBI press release. Official headline: “RBI releases Handbook of Statistics on Indian States, 2025-26”. Source text includes: “Today, the Reserve Bank of India released the 11th edition of its annual statistical publication, Handbook of Statistics on Indian States, 2025–26. The publication brings together a wide range of regional statistics from various sources. The Handbook provides historical data…”.",
+      "what_changed": "Listed by the source as RBI press release. Official headline: “RBI releases Handbook of Statistics on Indian States, 2025-26”. Source text includes: “Today, the Reserve Bank of India released the 11th edition of its annual statistical publication, Handbook of Statistics on Indian States, 2025–26. The publication brings together a wide range of regional statistics from various sources. The Handbook provides historical data...”.",
       "who_affected": "Sector tags come only from words in that text: Banking & finance. A tag means the word appeared. It does not mean every firm in that sector is covered.",
       "impact": "",
       "impact_from_notice": false,
@@ -838,20 +1051,20 @@
       "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0",
       "date": "2026-11-30",
       "date_precision": "published",
-      "excerpt": "",
+      "excerpt": "RBI/FMRD/2026-27/480 FMRD.DIRD.No.05/14.01.001/2026-27 November 30, 2026 To All Eligible Market Participants Madam / Sir, Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 Please refer to Paragraph 6 the Statement on Developmental and Regulatory...",
       "instrument": "RBI notification",
       "body_name": "",
       "language": "en",
       "sectors": [
         "banking"
       ],
-      "what_changed": "Listed by the source as RBI notification. Official headline: “Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026”.",
+      "what_changed": "Listed by the source as RBI notification. Official headline: “Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026”. Source text includes: “RBI/FMRD/2026-27/480 FMRD.DIRD.No.05/14.01.001/2026-27 November 30, 2026 To All Eligible Market Participants Madam / Sir, Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 Please refer to Paragraph 6 the Statement on Developmental and Regulatory...”.",
       "who_affected": "Sector tags come only from words in that text: Banking & finance. A tag means the word appeared. It does not mean every firm in that sector is covered.",
       "impact": "",
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-30T17:27:14+05:30"
     },
     {
@@ -1683,7 +1896,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-29T16:11:49+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-28T16:09:38+05:30"
     },
     {
@@ -1733,6 +1946,75 @@
       "first_seen": "2026-11-28T16:09:38+05:30"
     },
     {
+      "id": "0efaa70d0694f867",
+      "source": "sebi",
+      "source_name": "Securities and Exchange Board of India",
+      "feed": "sebi-rss",
+      "title": "Notice of attachment dated November 27, 2026 issued under RC 3166 of 2020 drawn against Phool Chand Bisay ( AIQPB4211L), Vinayak Homes and Real Estate (AADCV4004B), Jitendra Bisay (AFZPB2659A) and Yogendra Bisay (AFQPB2353A) in the matter of Vinayak Homes and Real Estate Limited",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-attachment-dated-november-27-2026-issued-under-rc-3166-of-2020-drawn-against-phool-chand-bisay-aiqpb4211l-vinayak-homes-and-real-estate-aadcv4004b-jitendra-bisay-afzpb2659a-and-yog-_106019.html",
+      "date": "2026-11-27",
+      "date_precision": "published",
+      "excerpt": "Notice of attachment dated November 27, 2026 issued under RC 3166 of 2020 drawn against Phool Chand Bisay ( AIQPB4211L), Vinayak Homes and Real Estate (AADCV4004B), Jitendra Bisay (AFZPB2659A) and Yogendra Bisay (AFQPB2353A) in the matter of Vinayak Homes and Real Estate Limited",
+      "instrument": "SEBI update",
+      "body_name": "",
+      "language": "en",
+      "sectors": [],
+      "what_changed": "Listed by the source as SEBI update. Official headline: “Notice of attachment dated November 27, 2026 issued under RC 3166 of 2020 drawn against Phool Chand Bisay ( AIQPB4211L), Vinayak Homes and Real Estate (AADCV4004B), Jitendra Bisay (AFZPB2659A) and Yogendra Bisay (AFQPB2353A) in the matter of Vinayak Homes and Real Estate Limited”.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
+      "first_seen": "2026-12-02T01:05:22+05:30"
+    },
+    {
+      "id": "d107d743dd207172",
+      "source": "sebi",
+      "source_name": "Securities and Exchange Board of India",
+      "feed": "sebi-rss",
+      "title": "Notice of attachment dated November 27, 2026 issued under RC 4759 of 2022 drawn against Active Rural Development India Limited (AAJCA8863D), Dilip Kumar Diwakar (ABGPD2004E), Polanki Umashankar Rao (ATYPR9064L), Ganesh Kumar Singh (BMSPS6948C) and Vandana Saha (DFDPS3198A) in the matter of Active Rural Development Limited",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-attachment-dated-november-27-2026-issued-under-rc-4759-of-2022-drawn-against-active-rural-development-india-limited-aajca8863d-dilip-kumar-diwakar-abgpd2004e-polanki-umashankar-rao-a-_106015.html",
+      "date": "2026-11-27",
+      "date_precision": "published",
+      "excerpt": "Notice of attachment dated November 27, 2026 issued under RC 4759 of 2022 drawn against Active Rural Development India Limited (AAJCA8863D), Dilip Kumar Diwakar (ABGPD2004E), Polanki Umashankar Rao (ATYPR9064L), Ganesh Kumar Singh (BMSPS6948C) and Vandana Saha (DFDPS3198A) in...",
+      "instrument": "SEBI update",
+      "body_name": "",
+      "language": "en",
+      "sectors": [],
+      "what_changed": "Listed by the source as SEBI update. Official headline: “Notice of attachment dated November 27, 2026 issued under RC 4759 of 2022 drawn against Active Rural Development India Limited (AAJCA8863D), Dilip Kumar Diwakar (ABGPD2004E), Polanki Umashankar Rao (ATYPR9064L), Ganesh Kumar Singh (BMSPS6948C) and Vandana Saha (DFDPS3198A) in the matter of Active Rural Development Limited”. Source text includes: “Notice of attachment dated November 27, 2026 issued under RC 4759 of 2022 drawn against Active Rural Development India Limited (AAJCA8863D), Dilip Kumar Diwakar (ABGPD2004E), Polanki Umashankar Rao (ATYPR9064L), Ganesh Kumar Singh (BMSPS6948C) and Vandana Saha (DFDPS3198A) in...”.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
+      "first_seen": "2026-12-02T01:05:22+05:30"
+    },
+    {
+      "id": "f421c602f2e2c574",
+      "source": "sebi",
+      "source_name": "Securities and Exchange Board of India",
+      "feed": "sebi-rss",
+      "title": "Notice of attachment dated November 27, 2026 issued under RC 3488 of 2021 drawn against M.L. Nagda (AAOPN7420K), A.R.Shingewar (AABPS3329R) and Madangopal Murllidhar Mundhra (AKBPM2697N) in the matter of Liberty Phosphate Limited",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-attachment-dated-november-27-2026-issued-under-rc-3488-of-2021-drawn-against-m-l-nagda-aaopn7420k-a-r-shingewar-aabps3329r-and-madangopal-murllidhar-mundhra-akbpm2697n-in-the-matter-_106013.html",
+      "date": "2026-11-27",
+      "date_precision": "published",
+      "excerpt": "Notice of attachment dated November 27, 2026 issued under RC 3488 of 2021 drawn against M.L. Nagda (AAOPN7420K), A.R.Shingewar (AABPS3329R) and Madangopal Murllidhar Mundhra (AKBPM2697N) in the matter of Liberty Phosphate Limited",
+      "instrument": "SEBI update",
+      "body_name": "",
+      "language": "en",
+      "sectors": [],
+      "what_changed": "Listed by the source as SEBI update. Official headline: “Notice of attachment dated November 27, 2026 issued under RC 3488 of 2021 drawn against M.L. Nagda (AAOPN7420K), A.R.Shingewar (AABPS3329R) and Madangopal Murllidhar Mundhra (AKBPM2697N) in the matter of Liberty Phosphate Limited”.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
+      "first_seen": "2026-12-02T01:05:22+05:30"
+    },
+    {
       "id": "de967e7cc6fa8216",
       "source": "sebi",
       "source_name": "Securities and Exchange Board of India",
@@ -1752,7 +2034,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-29T16:11:49+05:30"
     },
     {
@@ -1775,7 +2057,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-29T16:11:49+05:30"
     },
     {
@@ -1798,7 +2080,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-29T16:11:49+05:30"
     },
     {
@@ -1821,7 +2103,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-29T16:11:49+05:30"
     },
     {
@@ -1844,7 +2126,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-29T16:11:49+05:30"
     },
     {
@@ -1867,7 +2149,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-29T16:11:49+05:30"
     },
     {
@@ -1890,7 +2172,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-29T16:11:49+05:30"
     },
     {
@@ -1913,7 +2195,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-29T16:11:49+05:30"
     },
     {
@@ -1936,7 +2218,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-29T16:11:49+05:30"
     },
     {
@@ -1959,7 +2241,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-29T16:11:49+05:30"
     },
     {
@@ -1982,7 +2264,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-29T16:11:49+05:30"
     },
     {
@@ -2158,7 +2440,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-28T16:09:38+05:30"
     },
     {
@@ -2183,7 +2465,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-28T16:09:38+05:30"
     },
     {
@@ -2208,7 +2490,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-28T16:09:38+05:30"
     },
     {
@@ -2233,7 +2515,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-28T16:09:38+05:30"
     },
     {
@@ -2258,7 +2540,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-28T16:09:38+05:30"
     },
     {
@@ -2283,7 +2565,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-28T16:09:38+05:30"
     },
     {
@@ -2295,14 +2577,14 @@
       "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13762&Mode=0",
       "date": "2026-11-27",
       "date_precision": "published",
-      "excerpt": "RBI/DPSS/2026-27/479 CO.DPSS.POLC.No.S908/02-10-003/2026-27 November 27, 2026 The White Label ATMs Operators / All Scheduled Commercial Banks, including Regional Rural Banks / Urban Co-operative Banks / State Co-operative Banks / District Central Co-operative Banks /…",
+      "excerpt": "RBI/DPSS/2026-27/479 CO.DPSS.POLC.No.S908/02-10-003/2026-27 November 27, 2026 The White Label ATMs Operators / All Scheduled Commercial Banks, including Regional Rural Banks / Urban Co-operative Banks / State Co-operative Banks / District Central Co-operative Banks /...",
       "instrument": "RBI notification",
       "body_name": "",
       "language": "en",
       "sectors": [
         "banking"
       ],
-      "what_changed": "Listed by the source as RBI notification. Official headline: “Reserve Bank of India (White Label ATM Operators) Directions, 2026”. Source text includes: “RBI/DPSS/2026-27/479 CO.DPSS.POLC.No.S908/02-10-003/2026-27 November 27, 2026 The White Label ATMs Operators / All Scheduled Commercial Banks, including Regional Rural Banks / Urban Co-operative Banks / State Co-operative Banks / District Central Co-operative Banks /…”.",
+      "what_changed": "Listed by the source as RBI notification. Official headline: “Reserve Bank of India (White Label ATM Operators) Directions, 2026”. Source text includes: “RBI/DPSS/2026-27/479 CO.DPSS.POLC.No.S908/02-10-003/2026-27 November 27, 2026 The White Label ATMs Operators / All Scheduled Commercial Banks, including Regional Rural Banks / Urban Co-operative Banks / State Co-operative Banks / District Central Co-operative Banks /...”.",
       "who_affected": "Sector tags come only from words in that text: Banking & finance. A tag means the word appeared. It does not mean every firm in that sector is covered.",
       "impact": "",
       "impact_from_notice": false,
@@ -5133,48 +5415,48 @@
       "id": "ac3064e324b7514c",
       "source": "sebi",
       "source_name": "Securities and Exchange Board of India",
-      "feed": "sebi-rss",
+      "feed": "sebi-circulars",
       "title": "Half-yearly review of -Significant Indices- under SEBI (Index Providers) Regulations, 2024",
       "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/half-yearly-review-of-significant-indices-under-sebi-index-providers-regulations-2024_105853.html",
       "date": "2026-11-25",
       "date_precision": "published",
       "excerpt": "Half-yearly review of -Significant Indices- under SEBI (Index Providers) Regulations, 2024",
-      "instrument": "SEBI update",
+      "instrument": "SEBI circular",
       "body_name": "",
       "language": "en",
       "sectors": [],
-      "what_changed": "Listed by the source as SEBI update. Official headline: “Half-yearly review of -Significant Indices- under SEBI (Index Providers) Regulations, 2024”.",
+      "what_changed": "Listed by the source as SEBI circular. Official headline: “Half-yearly review of -Significant Indices- under SEBI (Index Providers) Regulations, 2024”.",
       "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
       "impact": "",
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-25T16:59:20+05:30"
     },
     {
       "id": "aea2d61dedfd7c64",
       "source": "sebi",
       "source_name": "Securities and Exchange Board of India",
-      "feed": "sebi-rss",
+      "feed": "sebi-circulars",
       "title": "Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies",
       "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/simplification-of-client-on-boarding-and-rationalisation-of-risk-management-framework-at-kyc-registration-agencies_105839.html",
       "date": "2026-11-25",
       "date_precision": "published",
       "excerpt": "Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies",
-      "instrument": "SEBI update",
+      "instrument": "SEBI circular",
       "body_name": "",
       "language": "en",
       "sectors": [
         "banking"
       ],
-      "what_changed": "Listed by the source as SEBI update. Official headline: “Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies”.",
+      "what_changed": "Listed by the source as SEBI circular. Official headline: “Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies”.",
       "who_affected": "Sector tags come only from words in that text: Banking & finance. A tag means the word appeared. It does not mean every firm in that sector is covered.",
       "impact": "The official text mentions a registration, licence, or compliance step. Open the source to see who it applies to.",
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-25T16:59:20+05:30"
     },
     {
@@ -10892,7 +11174,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-18T15:52:29+05:30"
     },
     {
@@ -15364,7 +15646,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-12T15:30:33+05:30"
     },
     {
@@ -19385,7 +19667,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-06T08:48:10+05:30"
     },
     {
@@ -19408,7 +19690,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-06T08:48:10+05:30"
     },
     {
@@ -19431,7 +19713,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-06T08:48:10+05:30"
     },
     {
@@ -20250,7 +20532,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-05T08:48:14+05:30"
     },
     {
@@ -21920,7 +22202,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-03T08:46:15+05:30"
     },
     {
@@ -21943,7 +22225,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-03T08:46:15+05:30"
     },
     {
@@ -22242,7 +22524,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-30T17:27:14+05:30",
+      "fetched_at": "2026-12-02T01:05:22+05:30",
       "first_seen": "2026-11-03T08:46:15+05:30"
     },
     {
