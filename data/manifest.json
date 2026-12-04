@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T06:14:34+05:30",
-  "item_count": 2680,
+  "generated_at": "2026-12-04T08:51:15+05:30",
+  "item_count": 2728,
   "source_families": [
     "cbic",
     "dgft",
@@ -39,7 +39,7 @@
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebirss.xml",
       "ok": true,
-      "fetched": 53,
+      "fetched": 51,
       "error": null
     },
     {
