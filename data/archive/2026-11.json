@@ -72,7 +72,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-04T08:51:15+05:30",
+      "fetched_at": "2026-12-05T16:26:35+05:30",
       "first_seen": "2026-12-02T01:05:22+05:30"
     },
     {
@@ -97,7 +97,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-04T08:51:15+05:30",
+      "fetched_at": "2026-12-05T16:26:35+05:30",
       "first_seen": "2026-12-02T01:05:22+05:30"
     },
     {
@@ -122,7 +122,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-04T08:51:15+05:30",
+      "fetched_at": "2026-12-05T16:26:35+05:30",
       "first_seen": "2026-12-02T01:05:22+05:30"
     },
     {
@@ -2128,7 +2128,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-04T08:51:15+05:30",
+      "fetched_at": "2026-12-05T16:26:35+05:30",
       "first_seen": "2026-11-29T16:11:49+05:30"
     },
     {
@@ -2500,14 +2500,14 @@
       "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13767&Mode=0",
       "date": "2026-11-27",
       "date_precision": "published",
-      "excerpt": "RBI/2026-27/315 DoR.AML.REC.No.268/14-01-001/2026-27 November 27, 2026 Reserve Bank of India (Urban Co-operative Banks - Know Your Customer) Second Amendment Directions, 2026 The Reserve Bank has issued instructions on ‘Operation of Bank Accounts and Money Mules’ in its…",
+      "excerpt": "RBI/2026-27/315 DoR.AML.REC.No.268/14-01-001/2026-27 November 27, 2026 Reserve Bank of India (Urban Co-operative Banks - Know Your Customer) Second Amendment Directions, 2026 The Reserve Bank has issued instructions on ‘Operation of Bank Accounts and Money Mules’ in its...",
       "instrument": "RBI notification",
       "body_name": "",
       "language": "en",
       "sectors": [
         "banking"
       ],
-      "what_changed": "Listed by the source as RBI notification. Official headline: “Reserve Bank of India (Urban Co-operative Banks - Know Your Customer) Second Amendment Directions, 2026”. Source text includes: “RBI/2026-27/315 DoR.AML.REC.No.268/14-01-001/2026-27 November 27, 2026 Reserve Bank of India (Urban Co-operative Banks - Know Your Customer) Second Amendment Directions, 2026 The Reserve Bank has issued instructions on ‘Operation of Bank Accounts and Money Mules’ in its…”.",
+      "what_changed": "Listed by the source as RBI notification. Official headline: “Reserve Bank of India (Urban Co-operative Banks - Know Your Customer) Second Amendment Directions, 2026”. Source text includes: “RBI/2026-27/315 DoR.AML.REC.No.268/14-01-001/2026-27 November 27, 2026 Reserve Bank of India (Urban Co-operative Banks - Know Your Customer) Second Amendment Directions, 2026 The Reserve Bank has issued instructions on ‘Operation of Bank Accounts and Money Mules’ in its...”.",
       "who_affected": "Sector tags come only from words in that text: Banking & finance. A tag means the word appeared. It does not mean every firm in that sector is covered.",
       "impact": "The official text says an existing instruction is amended or revised. Check the source for whether a form, condition, or list you already follow has changed.",
       "impact_from_notice": true,
@@ -2550,14 +2550,14 @@
       "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13765&Mode=0",
       "date": "2026-11-27",
       "date_precision": "published",
-      "excerpt": "RBI/2026-27/313 DoR.AML.REC.No.264/14-01-001/2026-27 November 27, 2026 Reserve Bank of India (Local Area Banks - Know Your Customer) Second Amendment Directions, 2026 The Reserve Bank has issued instructions on ‘Operation of Bank Accounts and Money Mules’ in its Reserve Bank…",
+      "excerpt": "RBI/2026-27/313 DoR.AML.REC.No.264/14-01-001/2026-27 November 27, 2026 Reserve Bank of India (Local Area Banks - Know Your Customer) Second Amendment Directions, 2026 The Reserve Bank has issued instructions on ‘Operation of Bank Accounts and Money Mules’ in its Reserve Bank...",
       "instrument": "RBI notification",
       "body_name": "",
       "language": "en",
       "sectors": [
         "banking"
       ],
-      "what_changed": "Listed by the source as RBI notification. Official headline: “Reserve Bank of India (Local Area Banks - Know Your Customer) Second Amendment Directions, 2026”. Source text includes: “RBI/2026-27/313 DoR.AML.REC.No.264/14-01-001/2026-27 November 27, 2026 Reserve Bank of India (Local Area Banks - Know Your Customer) Second Amendment Directions, 2026 The Reserve Bank has issued instructions on ‘Operation of Bank Accounts and Money Mules’ in its Reserve Bank…”.",
+      "what_changed": "Listed by the source as RBI notification. Official headline: “Reserve Bank of India (Local Area Banks - Know Your Customer) Second Amendment Directions, 2026”. Source text includes: “RBI/2026-27/313 DoR.AML.REC.No.264/14-01-001/2026-27 November 27, 2026 Reserve Bank of India (Local Area Banks - Know Your Customer) Second Amendment Directions, 2026 The Reserve Bank has issued instructions on ‘Operation of Bank Accounts and Money Mules’ in its Reserve Bank...”.",
       "who_affected": "Sector tags come only from words in that text: Banking & finance. A tag means the word appeared. It does not mean every firm in that sector is covered.",
       "impact": "The official text says an existing instruction is amended or revised. Check the source for whether a form, condition, or list you already follow has changed.",
       "impact_from_notice": true,
@@ -5479,7 +5479,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-04T08:51:15+05:30",
+      "fetched_at": "2026-12-05T16:26:35+05:30",
       "first_seen": "2026-11-25T16:59:20+05:30"
     },
     {
@@ -5504,7 +5504,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-04T08:51:15+05:30",
+      "fetched_at": "2026-12-05T16:26:35+05:30",
       "first_seen": "2026-11-25T16:59:20+05:30"
     },
     {
@@ -11222,7 +11222,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-04T08:51:15+05:30",
+      "fetched_at": "2026-12-05T16:26:35+05:30",
       "first_seen": "2026-11-18T15:52:29+05:30"
     },
     {
@@ -15694,7 +15694,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-04T08:51:15+05:30",
+      "fetched_at": "2026-12-05T16:26:35+05:30",
       "first_seen": "2026-11-12T15:30:33+05:30"
     },
     {
@@ -19715,7 +19715,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-04T08:51:15+05:30",
+      "fetched_at": "2026-12-05T16:26:35+05:30",
       "first_seen": "2026-11-06T08:48:10+05:30"
     },
     {
@@ -19738,7 +19738,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-04T08:51:15+05:30",
+      "fetched_at": "2026-12-05T16:26:35+05:30",
       "first_seen": "2026-11-06T08:48:10+05:30"
     },
     {
@@ -19761,7 +19761,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-04T08:51:15+05:30",
+      "fetched_at": "2026-12-05T16:26:35+05:30",
       "first_seen": "2026-11-06T08:48:10+05:30"
     },
     {
@@ -20580,7 +20580,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-04T08:51:15+05:30",
+      "fetched_at": "2026-12-05T16:26:35+05:30",
       "first_seen": "2026-11-05T08:48:14+05:30"
     },
     {
@@ -22250,7 +22250,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-04T08:51:15+05:30",
+      "fetched_at": "2026-12-05T16:26:35+05:30",
       "first_seen": "2026-11-03T08:46:15+05:30"
     },
     {
@@ -22273,7 +22273,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-04T08:51:15+05:30",
+      "fetched_at": "2026-12-05T16:26:35+05:30",
       "first_seen": "2026-11-03T08:46:15+05:30"
     },
     {
@@ -22572,7 +22572,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-04T08:51:15+05:30",
+      "fetched_at": "2026-12-05T16:26:35+05:30",
       "first_seen": "2026-11-03T08:46:15+05:30"
     },
     {
