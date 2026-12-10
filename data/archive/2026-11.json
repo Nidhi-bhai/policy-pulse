@@ -1,7 +1,57 @@
 {
   "month": "2026-11",
-  "item_count": 1674,
+  "item_count": 1681,
   "items": [
+    {
+      "id": "c555bfa213279a1f",
+      "source": "dgft",
+      "source_name": "Directorate General of Foreign Trade",
+      "feed": "dgft-notification",
+      "title": "Amendment in Import Policy Condition of Specific items covered under Chapter 29 of ITC (HS) 2022, Schedule-I (Import Policy)-reg.",
+      "url": "https://content.dgft.gov.in/Website/dgftprod/8083fa37-246f-4ecd-8460-5f08e72fb711/Notification no. 52 English_0001.pdf",
+      "date": "2026-11-30",
+      "date_precision": "published",
+      "excerpt": "",
+      "instrument": "DGFT notification 52/2026-27 (2026-27)",
+      "body_name": "DGFT",
+      "language": "en",
+      "sectors": [
+        "exports"
+      ],
+      "what_changed": "Listed by the source as DGFT notification 52/2026-27 (2026-27), DGFT. Official headline: “Amendment in Import Policy Condition of Specific items covered under Chapter 29 of ITC (HS) 2022, Schedule-I (Import Policy)-reg.”.",
+      "who_affected": "Sector tags come only from words in that text: Exports & trade. A tag means the word appeared. It does not mean every firm in that sector is covered.",
+      "impact": "The official text says an existing instruction is amended or revised. Check the source for whether a form, condition, or list you already follow has changed.",
+      "impact_from_notice": true,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
+      "first_seen": "2026-12-10T22:28:53+05:30"
+    },
+    {
+      "id": "ba8916b7861e50ef",
+      "source": "dgft",
+      "source_name": "Directorate General of Foreign Trade",
+      "feed": "dgft-notification",
+      "title": "Extension of Minimum Import Price (MIP) Condition of specific items covered under Chapter 29 of ITC HS, 2022, Schedule -I (Import Policy)- regarding.",
+      "url": "https://content.dgft.gov.in/Website/dgftprod/173e0807-22e7-4b88-adaf-fae66bd67791/Notification 53 in english_0001.pdf",
+      "date": "2026-11-30",
+      "date_precision": "published",
+      "excerpt": "",
+      "instrument": "DGFT notification 53/2026-27 (2026-27)",
+      "body_name": "DGFT",
+      "language": "en",
+      "sectors": [
+        "exports"
+      ],
+      "what_changed": "Listed by the source as DGFT notification 53/2026-27 (2026-27), DGFT. Official headline: “Extension of Minimum Import Price (MIP) Condition of specific items covered under Chapter 29 of ITC HS, 2022, Schedule -I (Import Policy)- regarding.”.",
+      "who_affected": "Sector tags come only from words in that text: Exports & trade. A tag means the word appeared. It does not mean every firm in that sector is covered.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
+      "first_seen": "2026-12-10T22:28:53+05:30"
+    },
     {
       "id": "074b9301c0f48d83",
       "source": "sebi",
@@ -2128,7 +2178,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-09T20:36:08+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-29T16:11:49+05:30"
     },
     {
@@ -4338,6 +4388,58 @@
       "first_seen": "2026-11-26T16:38:55+05:30"
     },
     {
+      "id": "f6b793123600ae19",
+      "source": "dgft",
+      "source_name": "Directorate General of Foreign Trade",
+      "feed": "dgft-notification",
+      "title": "Amendment in import policy of raw sugar classified under Exim Code 170114 of Chapter 17 of Schedule–1 (Import Policy) of ITC (HS), 2022- reg.",
+      "url": "https://content.dgft.gov.in/Website/dgftprod/fa1ec280-9b46-4147-8346-278db70085c1/Notification No. 51_0001.pdf",
+      "date": "2026-11-25",
+      "date_precision": "published",
+      "excerpt": "",
+      "instrument": "DGFT notification 51/2026-27 (2026)",
+      "body_name": "DGFT",
+      "language": "en",
+      "sectors": [
+        "exports",
+        "agri"
+      ],
+      "what_changed": "Listed by the source as DGFT notification 51/2026-27 (2026), DGFT. Official headline: “Amendment in import policy of raw sugar classified under Exim Code 170114 of Chapter 17 of Schedule–1 (Import Policy) of ITC (HS), 2022- reg.”.",
+      "who_affected": "Sector tags come only from words in that text: Exports & trade, Agriculture. A tag means the word appeared. It does not mean every firm in that sector is covered.",
+      "impact": "The official text says an existing instruction is amended or revised. Check the source for whether a form, condition, or list you already follow has changed.",
+      "impact_from_notice": true,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
+      "first_seen": "2026-12-10T22:28:53+05:30"
+    },
+    {
+      "id": "22d8aa4087436ebd",
+      "source": "dgft",
+      "source_name": "Directorate General of Foreign Trade",
+      "feed": "dgft-public-notice",
+      "title": "Extension of timeline for surrender of unutilised TRQ quantity allocated for import of 10 LMT of Raw Sugar – reg.",
+      "url": "https://content.dgft.gov.in/Website/dgftprod/2cadc777-2b3a-4430-9519-f991e4a01b1e/Public Notice No. 43_0001.pdf",
+      "date": "2026-11-25",
+      "date_precision": "published",
+      "excerpt": "",
+      "instrument": "DGFT public notice 43/2026-27 (2026)",
+      "body_name": "DGFT",
+      "language": "en",
+      "sectors": [
+        "exports",
+        "agri"
+      ],
+      "what_changed": "Listed by the source as DGFT public notice 43/2026-27 (2026), DGFT. Official headline: “Extension of timeline for surrender of unutilised TRQ quantity allocated for import of 10 LMT of Raw Sugar – reg.”.",
+      "who_affected": "Sector tags come only from words in that text: Exports & trade, Agriculture. A tag means the word appeared. It does not mean every firm in that sector is covered.",
+      "impact": "The official text refers to a timeline. Read the source for the date before you rely on it. PolicyPulse does not restate a deadline that is not in the headline.",
+      "impact_from_notice": true,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
+      "first_seen": "2026-12-10T22:28:53+05:30"
+    },
+    {
       "id": "97f71023a5e5641a",
       "source": "rbi",
       "source_name": "Reserve Bank of India",
@@ -5479,7 +5581,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-09T20:36:08+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-25T16:59:20+05:30"
     },
     {
@@ -5504,7 +5606,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-09T20:36:08+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-25T16:59:20+05:30"
     },
     {
@@ -6042,6 +6144,31 @@
       "basis": "keyword-rules",
       "fetched_at": "2026-11-24T18:11:44+05:30",
       "first_seen": "2026-11-24T18:11:44+05:30"
+    },
+    {
+      "id": "7b545c61d7da7677",
+      "source": "dgft",
+      "source_name": "Directorate General of Foreign Trade",
+      "feed": "dgft-public-notice",
+      "title": "Allocation of 8606 MTRV of raw cane sugar to USA under TRQ scheme for US fiscal year 2027",
+      "url": "https://content.dgft.gov.in/Website/dgftprod/d4721628-51ce-4811-a6d2-27754ca6d236/Public Notice-42 dt 23-11-2026 En.pdf",
+      "date": "2026-11-23",
+      "date_precision": "published",
+      "excerpt": "",
+      "instrument": "DGFT public notice 42/2026-27 (2026-27)",
+      "body_name": "DGFT",
+      "language": "en",
+      "sectors": [
+        "agri"
+      ],
+      "what_changed": "Listed by the source as DGFT public notice 42/2026-27 (2026-27), DGFT. Official headline: “Allocation of 8606 MTRV of raw cane sugar to USA under TRQ scheme for US fiscal year 2027”.",
+      "who_affected": "Sector tags come only from words in that text: Agriculture. A tag means the word appeared. It does not mean every firm in that sector is covered.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
+      "first_seen": "2026-12-10T22:28:53+05:30"
     },
     {
       "id": "f279951d4672845c",
@@ -8919,6 +9046,31 @@
       "first_seen": "2026-11-20T15:41:31+05:30"
     },
     {
+      "id": "b8adb2e1f0fc0fb1",
+      "source": "dgft",
+      "source_name": "Directorate General of Foreign Trade",
+      "feed": "dgft-notification",
+      "title": "Amendment in Import Policy Condition of Cut Flowers under HS Code 0603 of Chapter 06 of ITC (HS), 2022, Schedule-I (Import Policy). -reg.",
+      "url": "https://content.dgft.gov.in/Website/dgftprod/fcccc4d1-a017-4b8a-80f4-9a026844f59e/Notification 50_0001.pdf",
+      "date": "2026-11-19",
+      "date_precision": "published",
+      "excerpt": "",
+      "instrument": "DGFT notification 50/2026-27 (2026-27)",
+      "body_name": "DGFT",
+      "language": "en",
+      "sectors": [
+        "exports"
+      ],
+      "what_changed": "Listed by the source as DGFT notification 50/2026-27 (2026-27), DGFT. Official headline: “Amendment in Import Policy Condition of Cut Flowers under HS Code 0603 of Chapter 06 of ITC (HS), 2022, Schedule-I (Import Policy). -reg.”.",
+      "who_affected": "Sector tags come only from words in that text: Exports & trade. A tag means the word appeared. It does not mean every firm in that sector is covered.",
+      "impact": "The official text says an existing instruction is amended or revised. Check the source for whether a form, condition, or list you already follow has changed.",
+      "impact_from_notice": true,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
+      "first_seen": "2026-12-10T22:28:53+05:30"
+    },
+    {
       "id": "fdbca3b8301ca698",
       "source": "sebi",
       "source_name": "Securities and Exchange Board of India",
@@ -10141,6 +10293,32 @@
       "first_seen": "2026-11-19T16:00:39+05:30"
     },
     {
+      "id": "8471b911e95c879f",
+      "source": "dgft",
+      "source_name": "Directorate General of Foreign Trade",
+      "feed": "dgft-public-notice",
+      "title": "Opening of one-time window for submission of applications for allocation of available quantity under TRQ Scheme for import of raw sugar - reg.",
+      "url": "https://content.dgft.gov.in/Website/dgftprod/c8ccf867-ae1e-41ab-8f93-3d671115a128/PN-41_0001.pdf",
+      "date": "2026-11-18",
+      "date_precision": "published",
+      "excerpt": "",
+      "instrument": "DGFT public notice 41/2026-27 (2026-27)",
+      "body_name": "DGFT",
+      "language": "en",
+      "sectors": [
+        "exports",
+        "agri"
+      ],
+      "what_changed": "Listed by the source as DGFT public notice 41/2026-27 (2026-27), DGFT. Official headline: “Opening of one-time window for submission of applications for allocation of available quantity under TRQ Scheme for import of raw sugar - reg.”.",
+      "who_affected": "Sector tags come only from words in that text: Exports & trade, Agriculture. A tag means the word appeared. It does not mean every firm in that sector is covered.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
+      "first_seen": "2026-12-10T22:28:53+05:30"
+    },
+    {
       "id": "108413b92f19024d",
       "source": "sebi",
       "source_name": "Securities and Exchange Board of India",
@@ -11076,7 +11254,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-19T16:00:39+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-19T16:00:39+05:30"
     },
     {
@@ -11101,7 +11279,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-19T16:00:39+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-19T16:00:39+05:30"
     },
     {
@@ -11126,7 +11304,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-19T16:00:39+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-19T16:00:39+05:30"
     },
     {
@@ -11222,7 +11400,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-09T20:36:08+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-18T15:52:29+05:30"
     },
     {
@@ -14002,7 +14180,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-19T16:00:39+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-19T16:00:39+05:30"
     },
     {
@@ -14027,7 +14205,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-19T16:00:39+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-19T16:00:39+05:30"
     },
     {
@@ -15694,7 +15872,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-09T20:36:08+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-12T15:30:33+05:30"
     },
     {
@@ -15997,7 +16175,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-19T16:00:39+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-19T16:00:39+05:30"
     },
     {
@@ -16819,7 +16997,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-19T16:00:39+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-10T08:47:33+05:30"
     },
     {
@@ -16842,7 +17020,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-19T16:00:39+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-10T08:47:33+05:30"
     },
     {
@@ -17839,7 +18017,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-19T16:00:39+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-19T16:00:39+05:30"
     },
     {
@@ -19715,7 +19893,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-09T20:36:08+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-06T08:48:10+05:30"
     },
     {
@@ -19738,7 +19916,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-09T20:36:08+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-06T08:48:10+05:30"
     },
     {
@@ -19761,7 +19939,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-09T20:36:08+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-06T08:48:10+05:30"
     },
     {
@@ -20580,7 +20758,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-09T20:36:08+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-05T08:48:14+05:30"
     },
     {
@@ -21548,7 +21726,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-19T16:00:39+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-04T08:46:20+05:30"
     },
     {
@@ -22250,7 +22428,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-09T20:36:08+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-03T08:46:15+05:30"
     },
     {
@@ -22273,7 +22451,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-09T20:36:08+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-03T08:46:15+05:30"
     },
     {
@@ -22572,7 +22750,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-09T20:36:08+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-03T08:46:15+05:30"
     },
     {
@@ -22643,7 +22821,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-11-19T16:00:39+05:30",
+      "fetched_at": "2026-12-10T22:28:53+05:30",
       "first_seen": "2026-11-03T08:46:15+05:30"
     },
     {
