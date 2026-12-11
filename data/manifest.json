@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T22:28:53+05:30",
-  "item_count": 3148,
+  "generated_at": "2026-12-11T23:54:22+05:30",
+  "item_count": 3272,
   "source_families": [
     "cbic",
     "dgft",
@@ -11,7 +11,6 @@
   ],
   "sources_ok": [
     "cbic",
-    "dgft",
     "egazette",
     "pib",
     "rbi",
@@ -24,7 +23,7 @@
       "name": "Press Information Bureau",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "fetched": 65,
+      "fetched": 84,
       "error": null
     },
     {
@@ -48,16 +47,16 @@
       "name": "CBIC / GST",
       "url": "https://cbic-gst.gov.in/tickers.html",
       "ok": true,
-      "fetched": 25,
+      "fetched": 26,
       "error": null
     },
     {
       "id": "dgft",
       "name": "DGFT",
       "url": "https://www.dgft.gov.in/CP/?opt=trade-notice",
-      "ok": true,
-      "fetched": 518,
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "error": "SourceError: DGFT pages returned no documents (trade-notice: HTTP Error 403: Forbidden; notification: HTTP Error 403: Forbidden; public-notice: HTTP Error 403: Forbidden)"
     },
     {
       "id": "egazette",
