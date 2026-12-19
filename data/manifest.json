@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T13:59:56+05:30",
-  "item_count": 3703,
+  "generated_at": "2026-12-19T13:38:36+05:30",
+  "item_count": 3760,
   "source_families": [
     "cbic",
     "dgft",
@@ -23,7 +23,7 @@
       "name": "Press Information Bureau",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "fetched": 34,
+      "fetched": 28,
       "error": null
     },
     {
@@ -39,7 +39,7 @@
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebirss.xml",
       "ok": true,
-      "fetched": 52,
+      "fetched": 53,
       "error": null
     },
     {
