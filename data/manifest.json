@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T13:38:36+05:30",
-  "item_count": 3760,
+  "generated_at": "2026-12-20T13:56:27+05:30",
+  "item_count": 3791,
   "source_families": [
     "cbic",
     "dgft",
@@ -23,7 +23,7 @@
       "name": "Press Information Bureau",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "fetched": 28,
+      "fetched": 26,
       "error": null
     },
     {

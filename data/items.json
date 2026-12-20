@@ -1,8 +1,263 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T13:38:37+05:30",
-  "item_count": 3760,
+  "updated_at": "2026-12-20T13:56:29+05:30",
+  "item_count": 3791,
   "items": [
+    {
+      "id": "pib-2352021",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-english-listing",
+      "title": "Prime Minister condoles the loss of lives due to a mishap in Nagaur, Rajasthan",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352021&lang=1",
+      "date": "2026-12-20",
+      "date_precision": "published",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "Prime Minister's Office",
+      "language": "en",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release, Prime Minister's Office. Official headline: “Prime Minister condoles the loss of lives due to a mishap in Nagaur, Rajasthan”.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2352020",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-english-listing",
+      "title": "Prime Minister extends greetings to citizens on Gita Jayanti",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352020&lang=1",
+      "date": "2026-12-20",
+      "date_precision": "published",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "Prime Minister's Office",
+      "language": "en",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release, Prime Minister's Office. Official headline: “Prime Minister extends greetings to citizens on Gita Jayanti”.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2352019",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-english-listing",
+      "title": "INDIAN AIR FORCE TO INDUCT INDIGENOUS HTT-40 (ANKUR) BASIC TRAINER AT AIR FORCE STATION TAMBARAM",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352019&lang=1",
+      "date": "2026-12-20",
+      "date_precision": "published",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "Ministry of Defence",
+      "language": "en",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release, Ministry of Defence. Official headline: “INDIAN AIR FORCE TO INDUCT INDIGENOUS HTT-40 (ANKUR) BASIC TRAINER AT AIR FORCE STATION TAMBARAM”.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2352018",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-english-listing",
+      "title": "Raksha Mantri to hold bilateral talks with his Egyptian counterpart in New Delhi",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352018&lang=1",
+      "date": "2026-12-20",
+      "date_precision": "published",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "Ministry of Defence",
+      "language": "en",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release, Ministry of Defence. Official headline: “Raksha Mantri to hold bilateral talks with his Egyptian counterpart in New Delhi”.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2352047",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-english-listing",
+      "title": "NBA disburses Rs. 13.97 Crore under Access and Benefit-Sharing Mechanism for Biodiversity Conservation and Community Welfare",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352047&lang=1",
+      "date": "2026-12-20",
+      "date_precision": "published",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "Ministry of Environment, Forest and Climate Change",
+      "language": "en",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release, Ministry of Environment, Forest and Climate Change. Official headline: “NBA disburses Rs. 13.97 Crore under Access and Benefit-Sharing Mechanism for Biodiversity Conservation and Community Welfare”.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2352043",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-english-listing",
+      "title": "National Symposium on NAKSHA Concludes with Focus on Expanding Coverage to 1,000 ULBs and Strengthening Urban Land Governance based on the learnings gained during the symposium",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352043&lang=1",
+      "date": "2026-12-20",
+      "date_precision": "published",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "Ministry of Rural Development",
+      "language": "en",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release, Ministry of Rural Development. Official headline: “National Symposium on NAKSHA Concludes with Focus on Expanding Coverage to 1,000 ULBs and Strengthening Urban Land Governance based on the learnings gained during the symposium”.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "490632ad0bf06d80",
+      "source": "rbi",
+      "source_name": "Reserve Bank of India",
+      "feed": "rbi-press-releases",
+      "title": "171st Special SLBC Meeting for the State of Rajasthan",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225",
+      "date": "2026-12-19",
+      "date_precision": "published",
+      "excerpt": "Shri Sanjay Malhotra, Governor, Reserve Bank of India, presided over the 171st Special State Level Bankers’ Committee (SLBC) meeting for Rajasthan, held at Jaipur on December 19, 2026. The meeting was attended by Shri V. Srinivas, Chief Secretary, Government of Rajasthan...",
+      "instrument": "RBI press release",
+      "body_name": "",
+      "language": "en",
+      "sectors": [
+        "banking"
+      ],
+      "what_changed": "Listed by the source as RBI press release. Official headline: “171st Special SLBC Meeting for the State of Rajasthan”. Source text includes: “Shri Sanjay Malhotra, Governor, Reserve Bank of India, presided over the 171st Special State Level Bankers’ Committee (SLBC) meeting for Rajasthan, held at Jaipur on December 19, 2026. The meeting was attended by Shri V. Srinivas, Chief Secretary, Government of Rajasthan...”.",
+      "who_affected": "Sector tags come only from words in that text: Banking & finance. A tag means the word appeared. It does not mean every firm in that sector is covered.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "512e5932c7a82e2d",
+      "source": "egazette",
+      "source_name": "Gazette of India",
+      "feed": "egazette-extraordinary",
+      "title": "Publication of notification of Reliance Indus... [CG-DL-E-19122026-278965]",
+      "url": "https://egazette.gov.in/",
+      "date": "2026-12-19",
+      "date_precision": "published",
+      "excerpt": "Gazette ID CG-DL-E-19122026-278965. The eGazette homepage lists this extraordinary issue. The PDF is the download control beside that ID.",
+      "instrument": "Extraordinary Gazette CG-DL-E-19122026-278965",
+      "body_name": "Ministry of Commerce and Industry",
+      "language": "en",
+      "sectors": [],
+      "what_changed": "Listed by the source as Extraordinary Gazette CG-DL-E-19122026-278965, Ministry of Commerce and Industry. Official headline: “Publication of notification of Reliance Indus... [CG-DL-E-19122026-278965]”. Source text includes: “Gazette ID CG-DL-E-19122026-278965. The eGazette homepage lists this extraordinary issue. The PDF is the download control beside that ID.”.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "aa2e43dc344dc5bf",
+      "source": "egazette",
+      "source_name": "Gazette of India",
+      "feed": "egazette-extraordinary",
+      "title": "SC Railway Publication of Notification under ... [CG-TL-E-19122026-278964]",
+      "url": "https://egazette.gov.in/",
+      "date": "2026-12-19",
+      "date_precision": "published",
+      "excerpt": "Gazette ID CG-TL-E-19122026-278964. The eGazette homepage lists this extraordinary issue. The PDF is the download control beside that ID.",
+      "instrument": "Extraordinary Gazette CG-TL-E-19122026-278964",
+      "body_name": "Ministry of Railways",
+      "language": "en",
+      "sectors": [],
+      "what_changed": "Listed by the source as Extraordinary Gazette CG-TL-E-19122026-278964, Ministry of Railways. Official headline: “SC Railway Publication of Notification under ... [CG-TL-E-19122026-278964]”. Source text includes: “Gazette ID CG-TL-E-19122026-278964. The eGazette homepage lists this extraordinary issue. The PDF is the download control beside that ID.”.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "31e3e1e1c2d5dc75",
+      "source": "egazette",
+      "source_name": "Gazette of India",
+      "feed": "egazette-extraordinary",
+      "title": "Ministry of Railways Railway Board Computer C... [CG-DL-E-19122026-278963]",
+      "url": "https://egazette.gov.in/",
+      "date": "2026-12-19",
+      "date_precision": "published",
+      "excerpt": "Gazette ID CG-DL-E-19122026-278963. The eGazette homepage lists this extraordinary issue. The PDF is the download control beside that ID.",
+      "instrument": "Extraordinary Gazette CG-DL-E-19122026-278963",
+      "body_name": "Ministry of Railways",
+      "language": "en",
+      "sectors": [],
+      "what_changed": "Listed by the source as Extraordinary Gazette CG-DL-E-19122026-278963. Official headline: “Ministry of Railways Railway Board Computer C... [CG-DL-E-19122026-278963]”. Source text includes: “Gazette ID CG-DL-E-19122026-278963. The eGazette homepage lists this extraordinary issue. The PDF is the download control beside that ID.”.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "456f311af05a18bf",
+      "source": "egazette",
+      "source_name": "Gazette of India",
+      "feed": "egazette-extraordinary",
+      "title": "Ministry of New and Renewable Energy Scientis... [CG-DL-E-19122026-278962]",
+      "url": "https://egazette.gov.in/",
+      "date": "2026-12-19",
+      "date_precision": "published",
+      "excerpt": "Gazette ID CG-DL-E-19122026-278962. The eGazette homepage lists this extraordinary issue. The PDF is the download control beside that ID.",
+      "instrument": "Extraordinary Gazette CG-DL-E-19122026-278962",
+      "body_name": "Ministry of New and Renewable Energy",
+      "language": "en",
+      "sectors": [],
+      "what_changed": "Listed by the source as Extraordinary Gazette CG-DL-E-19122026-278962. Official headline: “Ministry of New and Renewable Energy Scientis... [CG-DL-E-19122026-278962]”. Source text includes: “Gazette ID CG-DL-E-19122026-278962. The eGazette homepage lists this extraordinary issue. The PDF is the download control beside that ID.”.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
     {
       "id": "pib-2351747",
       "source": "pib",
@@ -257,7 +512,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -280,7 +535,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -303,7 +558,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -328,7 +583,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -353,7 +608,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -378,7 +633,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -403,7 +658,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -428,7 +683,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -451,7 +706,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -474,7 +729,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -497,7 +752,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -520,7 +775,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -543,7 +798,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -566,7 +821,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -589,7 +844,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -612,7 +867,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -635,7 +890,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -658,7 +913,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -681,7 +936,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -704,7 +959,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -727,7 +982,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -750,7 +1005,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -773,7 +1028,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -1174,7 +1429,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-18T13:59:56+05:30"
     },
     {
@@ -1199,7 +1454,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-18T13:59:56+05:30"
     },
     {
@@ -1291,7 +1546,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -1314,7 +1569,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -1413,7 +1668,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-18T13:59:56+05:30"
     },
     {
@@ -1436,7 +1691,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-18T13:59:56+05:30"
     },
     {
@@ -1459,7 +1714,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-18T13:59:56+05:30"
     },
     {
@@ -1482,7 +1737,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-18T13:59:56+05:30"
     },
     {
@@ -1505,7 +1760,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-18T13:59:56+05:30"
     },
     {
@@ -1528,7 +1783,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-18T13:59:56+05:30"
     },
     {
@@ -2044,7 +2299,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-18T13:59:56+05:30"
     },
     {
@@ -2067,7 +2322,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-18T13:59:56+05:30"
     },
     {
@@ -3232,7 +3487,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-16T19:06:14+05:30"
     },
     {
@@ -3255,7 +3510,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-16T19:06:14+05:30"
     },
     {
@@ -3278,7 +3533,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-16T19:06:14+05:30"
     },
     {
@@ -3301,7 +3556,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-16T19:06:14+05:30"
     },
     {
@@ -3556,7 +3811,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-18T13:59:56+05:30"
     },
     {
@@ -3579,7 +3834,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-18T13:59:56+05:30"
     },
     {
@@ -3604,7 +3859,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-18T13:59:56+05:30"
     },
     {
@@ -3825,7 +4080,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-16T03:22:47+05:30"
     },
     {
@@ -3850,7 +4105,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-16T03:22:47+05:30"
     },
     {
@@ -3875,7 +4130,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-16T03:22:47+05:30"
     },
     {
@@ -3900,7 +4155,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-16T03:22:47+05:30"
     },
     {
@@ -3925,7 +4180,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-16T03:22:47+05:30"
     },
     {
@@ -3950,7 +4205,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-16T03:22:47+05:30"
     },
     {
@@ -3975,7 +4230,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-16T03:22:47+05:30"
     },
     {
@@ -4000,7 +4255,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-16T03:22:47+05:30"
     },
     {
@@ -4025,7 +4280,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-16T03:22:47+05:30"
     },
     {
@@ -4048,7 +4303,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-16T03:22:47+05:30"
     },
     {
@@ -11270,7 +11525,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-10T22:28:53+05:30"
     },
     {
@@ -11295,7 +11550,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-10T22:28:53+05:30"
     },
     {
@@ -13305,7 +13560,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-09T20:36:08+05:30"
     },
     {
@@ -17457,7 +17712,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-04T08:51:15+05:30"
     },
     {
@@ -17480,7 +17735,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-04T08:51:15+05:30"
     },
     {
@@ -17503,7 +17758,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-04T08:51:15+05:30"
     },
     {
@@ -18579,7 +18834,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-12-02T01:05:22+05:30"
     },
     {
@@ -20896,7 +21151,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-11-29T16:11:49+05:30"
     },
     {
@@ -24299,7 +24554,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-11-25T16:59:20+05:30"
     },
     {
@@ -24324,7 +24579,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-11-25T16:59:20+05:30"
     },
     {
@@ -30118,7 +30373,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-11-18T15:52:29+05:30"
     },
     {
@@ -34590,7 +34845,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-11-12T15:30:33+05:30"
     },
     {
@@ -38611,7 +38866,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-11-06T08:48:10+05:30"
     },
     {
@@ -38634,7 +38889,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-11-06T08:48:10+05:30"
     },
     {
@@ -38657,7 +38912,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-11-06T08:48:10+05:30"
     },
     {
@@ -39476,7 +39731,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-11-05T08:48:14+05:30"
     },
     {
@@ -41146,7 +41401,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-11-03T08:46:15+05:30"
     },
     {
@@ -41169,7 +41424,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-11-03T08:46:15+05:30"
     },
     {
@@ -41468,7 +41723,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-11-03T08:46:15+05:30"
     },
     {
@@ -43407,7 +43662,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-31T08:45:11+05:30"
     },
     {
@@ -43618,7 +43873,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-31T08:45:11+05:30"
     },
     {
@@ -45588,7 +45843,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-28T08:43:28+05:30"
     },
     {
@@ -46769,7 +47024,7 @@
       "impact": "",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": false
     },
@@ -49563,7 +49818,7 @@
       "impact": "",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": false
     },
@@ -49760,7 +50015,7 @@
       "impact": "",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": false
     },
@@ -49783,7 +50038,7 @@
       "impact": "",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": false
     },
@@ -49806,7 +50061,7 @@
       "impact": "",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": false
     },
@@ -49829,7 +50084,7 @@
       "impact": "",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": false
     },
@@ -50044,7 +50299,7 @@
       "impact": "",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": false
     },
@@ -50115,7 +50370,7 @@
       "impact": "",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": false
     },
@@ -50138,7 +50393,7 @@
       "impact": "",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": false
     },
@@ -50555,7 +50810,7 @@
       "impact": "The official text says an existing instruction is amended or revised. Check the source for whether a form, condition, or list you already follow has changed.",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": true
     },
@@ -50628,7 +50883,7 @@
       "impact": "The official text says an existing instruction is amended or revised. Check the source for whether a form, condition, or list you already follow has changed.",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": true
     },
@@ -51067,7 +51322,7 @@
       "impact": "The official text refers to a timeline. Read the source for the date before you rely on it. PolicyPulse does not restate a deadline that is not in the headline. The official text mentions a duty, tariff, or incentive. The rate, if any, is only in the source document. Do not take a number from this brief.",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": true
     },
@@ -51365,7 +51620,7 @@
       "impact": "",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": false
     },
@@ -51511,7 +51766,7 @@
       "impact": "",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": false
     },
@@ -51960,7 +52215,7 @@
       "impact": "",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": false
     },
@@ -52029,7 +52284,7 @@
       "impact": "The official text refers to a timeline. Read the source for the date before you rely on it. PolicyPulse does not restate a deadline that is not in the headline.",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": true
     },
@@ -52077,7 +52332,7 @@
       "impact": "",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": false
     },
@@ -52175,7 +52430,7 @@
       "impact": "The official text mentions a duty, tariff, or incentive. The rate, if any, is only in the source document. Do not take a number from this brief.",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": true
     },
@@ -52198,7 +52453,7 @@
       "impact": "The official text mentions a registration, licence, or compliance step. Open the source to see who it applies to.",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": true
     },
@@ -52471,7 +52726,7 @@
       "impact": "",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": false
     },
@@ -52494,7 +52749,7 @@
       "impact": "",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": false
     },
@@ -54069,7 +54324,7 @@
       "impact": "",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": false
     },
@@ -61056,6 +61311,468 @@
       "fetched_at": "2026-10-29T08:41:48+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": false
+    },
+    {
+      "id": "pib-2352036",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-rss",
+      "title": "प्रधानमंत्री ने राजस्थान के नागौर में घटी दुर्घटना में लोगों की मृत्यु पर शोक व्यक्त किया",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352036&lang=1",
+      "date": null,
+      "date_precision": "missing",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "",
+      "language": "hi",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release. Official headline: “प्रधानमंत्री ने राजस्थान के नागौर में घटी दुर्घटना में लोगों की मृत्यु पर शोक व्यक्त किया”. This headline is in Hindi on the official feed. The English wording above is the headline itself, not a translation.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2352035",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-rss",
+      "title": "प्रधानमंत्री ने गीता जयंती पर नागरिकों को शुभकामनाएँ दीं",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352035&lang=1",
+      "date": null,
+      "date_precision": "missing",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "",
+      "language": "hi",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release. Official headline: “प्रधानमंत्री ने गीता जयंती पर नागरिकों को शुभकामनाएँ दीं”. This headline is in Hindi on the official feed. The English wording above is the headline itself, not a translation.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2352038",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-rss",
+      "title": "भारतीय वायु सेना तांबरम एयर फोर्स स्टेशन में स्वदेशी एचटीटी-40 (अंकुर) बुनियादी प्रशिक्षक विमान को अपने बेड़े में शामिल करेगी",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352038&lang=1",
+      "date": null,
+      "date_precision": "missing",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "",
+      "language": "hi",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release. Official headline: “भारतीय वायु सेना तांबरम एयर फोर्स स्टेशन में स्वदेशी एचटीटी-40 (अंकुर) बुनियादी प्रशिक्षक विमान को अपने बेड़े में शामिल करेगी”. This headline is in Hindi on the official feed. The English wording above is the headline itself, not a translation.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2352024",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-rss",
+      "title": "रक्षा मंत्री नई दिल्ली में मिस्र के रक्षा मंत्री के साथ द्विपक्षीय वार्ता करेंगे",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352024&lang=1",
+      "date": null,
+      "date_precision": "missing",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "",
+      "language": "hi",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release. Official headline: “रक्षा मंत्री नई दिल्ली में मिस्र के रक्षा मंत्री के साथ द्विपक्षीय वार्ता करेंगे”. This headline is in Hindi on the official feed. The English wording above is the headline itself, not a translation.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2352022",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-rss",
+      "title": "आईएचएम लखनऊ ने वाराणसी की पाक कला विरासत को बढ़ावा देने के लिए कार्यक्रम का आयोजन किया",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352022&lang=1",
+      "date": null,
+      "date_precision": "missing",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "",
+      "language": "hi",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release. Official headline: “आईएचएम लखनऊ ने वाराणसी की पाक कला विरासत को बढ़ावा देने के लिए कार्यक्रम का आयोजन किया”. This headline is in Hindi on the official feed. The English wording above is the headline itself, not a translation.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2351987",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-rss",
+      "title": "वैज्ञानिक प्रगति और नैतिक उत्तरदायित्व को साथ-साथ आगे बढ़ना चाहिए: लोक सभा अध्यक्ष",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351987&lang=1",
+      "date": null,
+      "date_precision": "missing",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "",
+      "language": "hi",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release. Official headline: “वैज्ञानिक प्रगति और नैतिक उत्तरदायित्व को साथ-साथ आगे बढ़ना चाहिए: लोक सभा अध्यक्ष”. This headline is in Hindi on the official feed. The English wording above is the headline itself, not a translation.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2352040",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-rss",
+      "title": "वित्तीय समावेशन परिपूर्णता अभियान की प्रगति - 21 अक्टूबर 2026 से 15 जनवरी 2027 तक",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352040&lang=1",
+      "date": null,
+      "date_precision": "missing",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "",
+      "language": "hi",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release. Official headline: “वित्तीय समावेशन परिपूर्णता अभियान की प्रगति - 21 अक्टूबर 2026 से 15 जनवरी 2027 तक”. This headline is in Hindi on the official feed. The English wording above is the headline itself, not a translation.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2352023",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-rss",
+      "title": "रक्षा राज्य मंत्री श्री संजय सेठ ने रांची में पूर्व सैनिकों के लिए रोजगार मेले का शुभारंभ किया",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352023&lang=1",
+      "date": null,
+      "date_precision": "missing",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "",
+      "language": "hi",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release. Official headline: “रक्षा राज्य मंत्री श्री संजय सेठ ने रांची में पूर्व सैनिकों के लिए रोजगार मेले का शुभारंभ किया”. This headline is in Hindi on the official feed. The English wording above is the headline itself, not a translation.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2351978",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-rss",
+      "title": "सोशल मीडिया और गेमिंग प्लेटफॉर्म के लिए बच्चों की सुरक्षा से जुड़े दिशा-निर्देशों के मसौदे पर आम लोगों से सुझाव आमंत्रित",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351978&lang=1",
+      "date": null,
+      "date_precision": "missing",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "",
+      "language": "hi",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release. Official headline: “सोशल मीडिया और गेमिंग प्लेटफॉर्म के लिए बच्चों की सुरक्षा से जुड़े दिशा-निर्देशों के मसौदे पर आम लोगों से सुझाव आमंत्रित”. This headline is in Hindi on the official feed. The English wording above is the headline itself, not a translation.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2351975",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-rss",
+      "title": "नवनियुक्त वैज्ञानिकों के लिए अभिमुखीकरण कार्यक्रम, 14-19 दिसंबर, 2026 सीएसआईआर-एचआरडीसी परिसर, गाजियाबाद",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351975&lang=1",
+      "date": null,
+      "date_precision": "missing",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "",
+      "language": "hi",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release. Official headline: “नवनियुक्त वैज्ञानिकों के लिए अभिमुखीकरण कार्यक्रम, 14-19 दिसंबर, 2026 सीएसआईआर-एचआरडीसी परिसर, गाजियाबाद”. This headline is in Hindi on the official feed. The English wording above is the headline itself, not a translation.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2351979",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-rss",
+      "title": "राष्ट्रीय औषधीय शिक्षा एवं अनुसंधान संस्थान (नाइपर) हाजीपुर में 8वां वार्षिक दीक्षांत समारोह आयोजित किया गया 70 छात्रों को डिग्रियां प्रदान की गईं, चार को स्वर्ण पदक मिले",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351979&lang=1",
+      "date": null,
+      "date_precision": "missing",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "",
+      "language": "hi",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release. Official headline: “राष्ट्रीय औषधीय शिक्षा एवं अनुसंधान संस्थान (नाइपर) हाजीपुर में 8वां वार्षिक दीक्षांत समारोह आयोजित किया गया 70 छात्रों को डिग्रियां प्रदान की गईं, चार को स्वर्ण पदक मिले”. This headline is in Hindi on the official feed. The English wording above is the headline itself, not a translation.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2351976",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-rss",
+      "title": "राष्ट्रीय समाज रक्षा संस्थान ने वरिष्ठ नागरिकों की देखभाल के लिए कुशल कार्यबल तैयार करने के उद्देश्य से ‘जेरियाट्रिक केयर प्रोवाइडर’ (बुजुर्गों की देखभाल करने वाले) पाठ्यक्रम हेतु आवेदन आमंत्रित किए",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351976&lang=1",
+      "date": null,
+      "date_precision": "missing",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "",
+      "language": "hi",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release. Official headline: “राष्ट्रीय समाज रक्षा संस्थान ने वरिष्ठ नागरिकों की देखभाल के लिए कुशल कार्यबल तैयार करने के उद्देश्य से ‘जेरियाट्रिक केयर प्रोवाइडर’ (बुजुर्गों की देखभाल करने वाले) पाठ्यक्रम हेतु आवेदन आमंत्रित किए”. This headline is in Hindi on the official feed. The English wording above is the headline itself, not a translation.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2351925",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-rss",
+      "title": "उपराष्ट्रपति श्री सी. पी. राधाकृष्णन ने उपराष्ट्रपति भवन में क्रिसमस भोज का आयोजन किया; क्रिसमस की शुभकामनाएं दीं",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351925&lang=1",
+      "date": null,
+      "date_precision": "missing",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "",
+      "language": "hi",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release. Official headline: “उपराष्ट्रपति श्री सी. पी. राधाकृष्णन ने उपराष्ट्रपति भवन में क्रिसमस भोज का आयोजन किया; क्रिसमस की शुभकामनाएं दीं”. This headline is in Hindi on the official feed. The English wording above is the headline itself, not a translation.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2351915",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-rss",
+      "title": "प्रधानमंत्री ने डोमिनिका के प्रधानमंत्री के रूप में पुनः निर्वाचित होने पर रूजवेल्ट स्केरिट को बधाई दी",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351915&lang=1",
+      "date": null,
+      "date_precision": "missing",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "",
+      "language": "hi",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release. Official headline: “प्रधानमंत्री ने डोमिनिका के प्रधानमंत्री के रूप में पुनः निर्वाचित होने पर रूजवेल्ट स्केरिट को बधाई दी”. This headline is in Hindi on the official feed. The English wording above is the headline itself, not a translation.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2351938",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-rss",
+      "title": "गति शक्ति विश्वविद्यालय विनिर्माण क्षेत्र, टनल इंजीनियरिंग, रक्षा लॉजिस्टिक्स और समाधान की सोच को आगे बढ़ाएगा: श्री अश्विनी वैष्णव",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351938&lang=1",
+      "date": null,
+      "date_precision": "missing",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "",
+      "language": "hi",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release. Official headline: “गति शक्ति विश्वविद्यालय विनिर्माण क्षेत्र, टनल इंजीनियरिंग, रक्षा लॉजिस्टिक्स और समाधान की सोच को आगे बढ़ाएगा: श्री अश्विनी वैष्णव”. This headline is in Hindi on the official feed. The English wording above is the headline itself, not a translation.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2351926",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-rss",
+      "title": "भारतीय नौसेना ने एएसडब्ल्यू शैलो वॉटर क्राफ्ट आईएनएस अमिनी और डाइविंग सपोर्ट क्राफ्ट डीएससी ए22 को नौसेना में शामिल किया",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351926&lang=1",
+      "date": null,
+      "date_precision": "missing",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "",
+      "language": "hi",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release. Official headline: “भारतीय नौसेना ने एएसडब्ल्यू शैलो वॉटर क्राफ्ट आईएनएस अमिनी और डाइविंग सपोर्ट क्राफ्ट डीएससी ए22 को नौसेना में शामिल किया”. This headline is in Hindi on the official feed. The English wording above is the headline itself, not a translation.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2351918",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-rss",
+      "title": "आर्टिफिशियल इंटैलिजेंस, डीप टेक और क्वांटम टेक्नोलॉजी अगली औद्योगिक क्रांति को आकार देंगी: केंद्रीय मंत्री डॉ. जितेंद्र सिंह",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351918&lang=1",
+      "date": null,
+      "date_precision": "missing",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "",
+      "language": "hi",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release. Official headline: “आर्टिफिशियल इंटैलिजेंस, डीप टेक और क्वांटम टेक्नोलॉजी अगली औद्योगिक क्रांति को आकार देंगी: केंद्रीय मंत्री डॉ. जितेंद्र सिंह”. This headline is in Hindi on the official feed. The English wording above is the headline itself, not a translation.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2351943",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-rss",
+      "title": "भारत, किफायती स्वास्थ्य सेवाओं, औषधीय नवाचार और निवारक चिकित्सा के क्षेत्र में वैश्विक गंतव्य के रूप में उभर रहा है: डॉ. जितेंद्र सिंह",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351943&lang=1",
+      "date": null,
+      "date_precision": "missing",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "",
+      "language": "hi",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release. Official headline: “भारत, किफायती स्वास्थ्य सेवाओं, औषधीय नवाचार और निवारक चिकित्सा के क्षेत्र में वैश्विक गंतव्य के रूप में उभर रहा है: डॉ. जितेंद्र सिंह”. This headline is in Hindi on the official feed. The English wording above is the headline itself, not a translation.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2351890",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-rss",
+      "title": "निर्यात ऋण को सुदृढ़ करने और निर्यात वृद्धि को बढ़ावा देने के लिए सरकार ने प्रयास तेज किए",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351890&lang=1",
+      "date": null,
+      "date_precision": "missing",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "",
+      "language": "hi",
+      "sectors": [
+        "exports"
+      ],
+      "what_changed": "Listed by the source as PIB press release. Official headline: “निर्यात ऋण को सुदृढ़ करने और निर्यात वृद्धि को बढ़ावा देने के लिए सरकार ने प्रयास तेज किए”. This headline is in Hindi on the official feed. The English wording above is the headline itself, not a translation.",
+      "who_affected": "Sector tags come only from words in that text: Exports & trade. A tag means the word appeared. It does not mean every firm in that sector is covered.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
+    },
+    {
+      "id": "pib-2351921",
+      "source": "pib",
+      "source_name": "Press Information Bureau",
+      "feed": "pib-rss",
+      "title": "केंद्रीय स्वास्थ्य मंत्री श्री जे. पी. नड्डा ने एम्स, नई दिल्ली के 52वें दीक्षांत समारोह को संबोधित किया",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351921&lang=1",
+      "date": null,
+      "date_precision": "missing",
+      "excerpt": "",
+      "instrument": "PIB press release",
+      "body_name": "",
+      "language": "hi",
+      "sectors": [],
+      "what_changed": "Listed by the source as PIB press release. Official headline: “केंद्रीय स्वास्थ्य मंत्री श्री जे. पी. नड्डा ने एम्स, नई दिल्ली के 52वें दीक्षांत समारोह को संबोधित किया”. This headline is in Hindi on the official feed. The English wording above is the headline itself, not a translation.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
+      "first_seen": "2026-12-20T13:56:27+05:30"
     },
     {
       "id": "pib-2351799",
@@ -88250,7 +88967,7 @@
       "impact": "",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": false
     },
@@ -88273,7 +88990,7 @@
       "impact": "",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": false
     },
@@ -88298,7 +89015,7 @@
       "impact": "The official text mentions a registration, licence, or compliance step. Open the source to see who it applies to.",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": true
     },
@@ -88321,7 +89038,7 @@
       "impact": "",
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2026-12-19T13:38:36+05:30",
+      "fetched_at": "2026-12-20T13:56:27+05:30",
       "first_seen": "2026-10-27T13:42:07+05:30",
       "impact_from_notice": false
     }
