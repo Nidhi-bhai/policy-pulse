@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T15:07:41+05:30",
-  "item_count": 4428,
+  "generated_at": "2027-01-01T15:27:23+05:30",
+  "item_count": 4481,
   "source_families": [
     "cbic",
     "dgft",
@@ -13,7 +13,6 @@
     "cbic",
     "egazette",
     "pib",
-    "rbi",
     "sebi"
   ],
   "llm": "off",
@@ -23,23 +22,23 @@
       "name": "Press Information Bureau",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "fetched": 36,
+      "fetched": 30,
       "error": null
     },
     {
       "id": "rbi",
       "name": "Reserve Bank of India",
       "url": "https://rbi.org.in/pressreleases_rss.xml",
-      "ok": true,
-      "fetched": 20,
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
       "id": "sebi",
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebirss.xml",
       "ok": true,
-      "fetched": 53,
+      "fetched": 55,
       "error": null
     },
     {
