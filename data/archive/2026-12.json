@@ -1,7 +1,30 @@
 {
   "month": "2026-12",
-  "item_count": 1843,
+  "item_count": 1846,
   "items": [
+    {
+      "id": "78c6d56f2a9e2da2",
+      "source": "sebi",
+      "source_name": "Securities and Exchange Board of India",
+      "feed": "sebi-rss",
+      "title": "Appeal No. 7215 of 2026 filed by Dhiraj Pal",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7215-of-2026-filed-by-dhiraj-pal_106600.html",
+      "date": "2026-12-31",
+      "date_precision": "published",
+      "excerpt": "Appeal No. 7215 of 2026 filed by Dhiraj Pal",
+      "instrument": "SEBI update",
+      "body_name": "",
+      "language": "en",
+      "sectors": [],
+      "what_changed": "Listed by the source as SEBI update. Official headline: “Appeal No. 7215 of 2026 filed by Dhiraj Pal”.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "",
+      "impact_from_notice": false,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
+      "first_seen": "2027-01-02T14:51:54+05:30"
+    },
     {
       "id": "48e648e15e469923",
       "source": "sebi",
@@ -22,7 +45,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2027-01-01T15:27:23+05:30"
     },
     {
@@ -45,7 +68,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2027-01-01T15:27:23+05:30"
     },
     {
@@ -68,7 +91,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2027-01-01T15:27:23+05:30"
     },
     {
@@ -91,7 +114,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2027-01-01T15:27:23+05:30"
     },
     {
@@ -114,7 +137,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2027-01-01T15:27:23+05:30"
     },
     {
@@ -137,7 +160,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2027-01-01T15:27:23+05:30"
     },
     {
@@ -160,7 +183,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2027-01-01T15:27:23+05:30"
     },
     {
@@ -183,7 +206,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2027-01-01T15:27:23+05:30"
     },
     {
@@ -206,7 +229,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2027-01-01T15:27:23+05:30"
     },
     {
@@ -229,7 +252,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2027-01-01T15:27:23+05:30"
     },
     {
@@ -252,7 +275,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2027-01-01T15:27:23+05:30"
     },
     {
@@ -275,7 +298,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2027-01-01T15:27:23+05:30"
     },
     {
@@ -298,7 +321,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2027-01-01T15:27:23+05:30"
     },
     {
@@ -321,7 +344,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2027-01-01T15:27:23+05:30"
     },
     {
@@ -344,7 +367,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2027-01-01T15:27:23+05:30"
     },
     {
@@ -367,7 +390,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2027-01-01T15:27:23+05:30"
     },
     {
@@ -981,7 +1004,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2026-12-31T15:07:41+05:30"
     },
     {
@@ -1004,7 +1027,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2026-12-31T15:07:41+05:30"
     },
     {
@@ -1027,7 +1050,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2026-12-31T15:07:41+05:30"
     },
     {
@@ -1050,7 +1073,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2026-12-31T15:07:41+05:30"
     },
     {
@@ -1073,7 +1096,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2026-12-31T15:07:41+05:30"
     },
     {
@@ -1096,7 +1119,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2026-12-31T15:07:41+05:30"
     },
     {
@@ -1192,6 +1215,52 @@
       "first_seen": "2026-12-31T15:07:41+05:30"
     },
     {
+      "id": "da11ea47f2648abe",
+      "source": "sebi",
+      "source_name": "Securities and Exchange Board of India",
+      "feed": "sebi-rss",
+      "title": "SEBI order for compliance - Release Order dated December 30, 2026 issued under RC No. 7754 of 2024 drawn against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-30-2026-issued-under-rc-no-7754-of-2024-drawn-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106607.html",
+      "date": "2026-12-30",
+      "date_precision": "published",
+      "excerpt": "SEBI order for compliance - Release Order dated December 30, 2026 issued under RC No. 7754 of 2024 drawn against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+      "instrument": "SEBI update",
+      "body_name": "",
+      "language": "en",
+      "sectors": [],
+      "what_changed": "Listed by the source as SEBI update. Official headline: “SEBI order for compliance - Release Order dated December 30, 2026 issued under RC No. 7754 of 2024 drawn against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.”.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "The official text mentions a registration, licence, or compliance step. Open the source to see who it applies to.",
+      "impact_from_notice": true,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
+      "first_seen": "2027-01-02T14:51:54+05:30"
+    },
+    {
+      "id": "d7301d72ed3c7678",
+      "source": "sebi",
+      "source_name": "Securities and Exchange Board of India",
+      "feed": "sebi-rss",
+      "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7754 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7754-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106601.html",
+      "date": "2026-12-30",
+      "date_precision": "published",
+      "excerpt": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7754 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+      "instrument": "SEBI update",
+      "body_name": "",
+      "language": "en",
+      "sectors": [],
+      "what_changed": "Listed by the source as SEBI update. Official headline: “SEBI Order for Compliance – Completion Order for Recovery Certificate No.7754 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.”.",
+      "who_affected": "No sector keyword from the PolicyPulse list matched this text, so the item stays on the latest feed and is not filed on a sector page.",
+      "impact": "The official text mentions a registration, licence, or compliance step. Open the source to see who it applies to.",
+      "impact_from_notice": true,
+      "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
+      "basis": "keyword-rules",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
+      "first_seen": "2027-01-02T14:51:54+05:30"
+    },
+    {
       "id": "6bb07f502a740fbd",
       "source": "rbi",
       "source_name": "Reserve Bank of India",
@@ -1236,7 +1305,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2026-12-31T15:07:41+05:30"
     },
     {
@@ -3072,7 +3141,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2026-12-30T15:05:18+05:30"
     },
     {
@@ -7301,7 +7370,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2026-12-24T14:31:06+05:30"
     },
     {
@@ -11243,7 +11312,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2026-12-19T13:38:36+05:30"
     },
     {
@@ -13794,7 +13863,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2026-12-16T19:06:14+05:30"
     },
     {
@@ -14587,7 +14656,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2026-12-16T03:22:47+05:30"
     },
     {
@@ -14610,7 +14679,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2026-12-16T03:22:47+05:30"
     },
     {
@@ -22252,7 +22321,7 @@
       "impact_from_notice": true,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2026-12-22T14:42:05+05:30"
     },
     {
@@ -28042,7 +28111,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2026-12-04T08:51:15+05:30"
     },
     {
@@ -28065,7 +28134,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2026-12-04T08:51:15+05:30"
     },
     {
@@ -28088,7 +28157,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2026-12-04T08:51:15+05:30"
     },
     {
@@ -29164,7 +29233,7 @@
       "impact_from_notice": false,
       "action": "Open the official source linked on this page and check whether it changes anything you file, ship, price, or lend. This brief is a reading aid, not legal, tax, or investment advice.",
       "basis": "keyword-rules",
-      "fetched_at": "2027-01-01T15:27:23+05:30",
+      "fetched_at": "2027-01-02T14:51:54+05:30",
       "first_seen": "2026-12-02T01:05:22+05:30"
     },
     {
